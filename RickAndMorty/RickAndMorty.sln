@@ -1,0 +1,78 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34825.169
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RickAndMorty", "RickAndMorty.csproj", "{F5E9E4AE-112A-4DAF-9A9D-6233637E1E2A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2} = {D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2}
+		{E0656C11-7872-494E-AB41-53DC4E3167FC} = {E0656C11-7872-494E-AB41-53DC4E3167FC}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RickAndMortyDomain", "..\RickAndMortyDomain\RickAndMortyDomain.csproj", "{C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RickAndMortyData", "..\RickAndMortyData\RickAndMortyData.csproj", "{D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2}"
+	ProjectSection(ProjectDependencies) = postProject
+		{C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3} = {C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RickAndMortyService", "..\RickAndMortyServer\RickAndMortyService.csproj", "{D031893F-8919-4964-B00E-E6A857FD817B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3} = {C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3}
+		{D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2} = {D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RickAndMortyExternalApi", "..\RickAndMortyExternalApi\RickAndMortyExternalApi.csproj", "{4225788E-87C1-4631-9D1A-D08F63987CB6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RickAndMortyCache", "..\RickAndMortyCache\RickAndMortyCache.csproj", "{67EC7092-B648-4A90-B228-6B0CBBF5FBCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RickAndMortyAuthentication", "..\RickAndMortyAuthentication\RickAndMortyAuthentication.csproj", "{E0656C11-7872-494E-AB41-53DC4E3167FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RickAndMortyTests", "..\RickAndMortyTests\RickAndMortyTests.csproj", "{87EABEC0-39AA-44D6-8377-8C3343334410}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5E9E4AE-112A-4DAF-9A9D-6233637E1E2A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5E9E4AE-112A-4DAF-9A9D-6233637E1E2A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5E9E4AE-112A-4DAF-9A9D-6233637E1E2A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5E9E4AE-112A-4DAF-9A9D-6233637E1E2A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5900DE3-B89A-4ADF-A4E0-0A8C0890A3B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6D44D7E-BA60-4CC1-8E59-0E4BD4081EE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D031893F-8919-4964-B00E-E6A857FD817B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D031893F-8919-4964-B00E-E6A857FD817B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D031893F-8919-4964-B00E-E6A857FD817B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D031893F-8919-4964-B00E-E6A857FD817B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4225788E-87C1-4631-9D1A-D08F63987CB6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4225788E-87C1-4631-9D1A-D08F63987CB6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4225788E-87C1-4631-9D1A-D08F63987CB6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4225788E-87C1-4631-9D1A-D08F63987CB6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67EC7092-B648-4A90-B228-6B0CBBF5FBCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67EC7092-B648-4A90-B228-6B0CBBF5FBCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67EC7092-B648-4A90-B228-6B0CBBF5FBCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67EC7092-B648-4A90-B228-6B0CBBF5FBCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0656C11-7872-494E-AB41-53DC4E3167FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0656C11-7872-494E-AB41-53DC4E3167FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0656C11-7872-494E-AB41-53DC4E3167FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0656C11-7872-494E-AB41-53DC4E3167FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87EABEC0-39AA-44D6-8377-8C3343334410}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87EABEC0-39AA-44D6-8377-8C3343334410}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87EABEC0-39AA-44D6-8377-8C3343334410}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87EABEC0-39AA-44D6-8377-8C3343334410}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {26206C3F-AE06-4954-9C23-8D977BC5E184}
+	EndGlobalSection
+EndGlobal

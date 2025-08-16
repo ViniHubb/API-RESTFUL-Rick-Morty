@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>9c497ebd-fb72-4ea4-98f3-5901a054c8b5</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.0">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="9.0.3" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="9.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\RickAndMortyAuthentication\RickAndMortyAuthentication.csproj" />
+	<ProjectReference Include="..\RickAndMortyCache\RickAndMortyCache.csproj" />
+	<ProjectReference Include="..\RickAndMortyData\RickAndMortyData.csproj" />
+	<ProjectReference Include="..\RickAndMortyExternalApi\RickAndMortyExternalApi.csproj" />
+	<ProjectReference Include="..\RickAndMortyServer\RickAndMortyService.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\index.html" />
+	<InternalsVisibleTo Include="RickAndMortyTests"/>
+  </ItemGroup>
+
+</Project>
